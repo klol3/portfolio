@@ -1,0 +1,10 @@
+# Freebuff desktop app data (not part of the site)
+.freebuff/
+desktop-v2.db
+desktop-v2.db-shm
+desktop-v2.db-wal
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
