@@ -152,7 +152,7 @@ const PORTFOLIO = {
   experience: [
     {
       role: "Soft Robotics Research Assistant — Hawkes Lab",
-      org: "UCSB College of Engineering · Part-time",
+      org: "UCSB College of Engineering",
       location: "Goleta, CA · Hybrid",
       period: "Jan 2026 – Present",
       tag: "Research · Soft Robotics",
@@ -176,8 +176,8 @@ const PORTFOLIO = {
       ],
     },
     {
-      role: "AutoSub Robotics Team",
-      org: "AutoSub · UCSB RoboSub",
+      role: "Technical Director",
+      org: "AutoSub",
       location: "Goleta, CA",
       period: "Apr 2026 – Present",
       tag: "AUV · Co-founder",
