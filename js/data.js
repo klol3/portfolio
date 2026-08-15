@@ -103,6 +103,7 @@ const PORTFOLIO = {
         "Fusion 360",
         "Finite Element Analysis (FEA)",
         "Engineering Drawings (GD&T)",
+        "KiCad (PCB Design)",
       ],
     },
     {
@@ -115,6 +116,7 @@ const PORTFOLIO = {
         "Sensor Integration",
         "Arduino & Microcontrollers",
         "PID / Motor Control",
+        "ESP32 / ESP-NOW Telemetry",
       ],
     },
     {
@@ -149,16 +151,16 @@ const PORTFOLIO = {
   /* ---------- Experience (most recent first) ---------- */
   experience: [
     {
-      role: "Soft Robotics Undergraduate Researcher",
-      org: "Hawkes Lab @ UCSB · Robert Mehrabian College of Engineering",
-      location: "Goleta, CA",
-      period: "Fall 2025 – Present",
+      role: "Soft Robotics Research Assistant — Hawkes Lab",
+      org: "UCSB College of Engineering · Part-time",
+      location: "Goleta, CA · Hybrid",
+      period: "Jan 2026 – Present",
       tag: "Research · Soft Robotics",
       bullets: [
-        "Building hardware for an untethered isoperimetric soft robot under Prof. Elliot Hawkes.",
-        "Designed and 3D-printed custom PLA mounts integrating motor-controlling PCBs into magnetically secured rigid enclosures, merging electrical and structural design into one assembly.",
-        "Engineered airtight sealed endcaps and a custom pressure-sensing PCB for inflatable structural members sustaining 5 psi internal pressure, improving long-term reliability.",
-        "Delivered an end-to-end pressure-sensing system — component selection, breadboarding, soldering, Python programming, custom PCB design, assembly, and software integration — reducing hardware footprint area by 54%.",
+        "Engineering untethered soft robotics hardware and firmware under Prof. Elliot Hawkes.",
+        "Developed custom PLA/ABS enclosure mounts integrating motor-driver PCBs into magnetically secured structural assemblies — unifying mechanical housing and electrical layouts into a single compact form factor.",
+        "Designed and fabricated a custom pressure-sensing PCB from scratch, enabling accurate pneumatic measurement — leading component selection, schematic editing, board layout, and hand-soldering assembly using KiCad.",
+        "Architected a low-latency wireless telemetry pipeline using ESP32 microcontrollers and ESP-NOW to broadcast live pressure sensor readings over 2.4 GHz radio via a custom pressure data script and JSON serialization.",
       ],
     },
     {
@@ -174,16 +176,13 @@ const PORTFOLIO = {
       ],
     },
     {
-      role: "Mechanical / Electrical Engineering Group Lead",
-      org: "Autonomous Aerial Vehicles · ASDRP",
-      location: "Fremont, CA",
-      period: "Oct 2023 – May 2025",
-      tag: "UAV · Team Lead",
+      role: "AutoSub Robotics Team",
+      org: "AutoSub · UCSB Marine Robotics",
+      location: "Goleta, CA",
+      period: "Apr 2026 – Present",
+      tag: "AUV · Marine Robotics",
       bullets: [
-        "Led a 7-person hardware team building autonomous search-and-rescue drones, managing the full product lifecycle from design through field-ready prototype.",
-        "Designed and fabricated custom drone components (thruster guards, sensor mounts, electrical trays) with FDM printing and drill pressing.",
-        "Integrated sensor arrays enabling terrain mapping and route optimization for first responders, coordinating between mechanical, electrical, and software teams.",
-        "Presented research results to 100+ attendees at national research expos.",
+        "Advising mechanical design for AutoSub — UCSB's first marine robotics club — as it builds its first underwater vehicle prototype (pressure hull, frame, and thruster mounts) with sights set on the international RoboSub competition.",
       ],
     },
     {
@@ -197,6 +196,19 @@ const PORTFOLIO = {
         "Manufactured and tested waterproof servo-actuated mechanisms rated to 250 kPa; all components functioned correctly over 4+ years of field use with zero pressure failures.",
         "Engineered electronics-bay waterproofing with O-ring seals and epoxy resin, protecting sensitive hardware in high-pressure underwater environments.",
         "Team placed 2nd (2022) and 5th (2023) internationally.",
+      ],
+    },
+    {
+      role: "Mechanical / Electrical Engineering Group Lead",
+      org: "Autonomous Aerial Vehicles · ASDRP",
+      location: "Fremont, CA",
+      period: "Oct 2023 – May 2025",
+      tag: "UAV · Team Lead",
+      bullets: [
+        "Led a 7-person hardware team building autonomous search-and-rescue drones, managing the full product lifecycle from design through field-ready prototype.",
+        "Designed and fabricated custom drone components (thruster guards, sensor mounts, electrical trays) with FDM printing and drill pressing.",
+        "Integrated sensor arrays enabling terrain mapping and route optimization for first responders, coordinating between mechanical, electrical, and software teams.",
+        "Presented research results to 100+ attendees at national research expos.",
       ],
     },
   ],
