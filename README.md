@@ -93,14 +93,23 @@ contact links, terminal text) is in **`js/data.js`**. Edit it, save, refresh.
 
 ## Deploying (replacing the Wix site)
 
-You'll need a new home for the site. Two easy free options:
+You'll need a new home for the site. Free options, best first:
 
-**Option A — Netlify Drop (easiest)**
+**Option A — Cloudflare Pages (recommended — unlimited bandwidth, free SSL,
+works with a private repo, auto-deploys on every push)**
+1. The site lives at github.com/klol3/portfolio (already pushed).
+2. dash.cloudflare.com → **Workers & Pages → Create → Pages → Connect to Git** →
+   pick the `portfolio` repo.
+3. Framework preset: **None** — leave **Build command** and **Build output
+   directory** empty. Your site is plain static HTML with no build step.
+4. Deploy. You get a `*.pages.dev` URL and automatic redeploys on every `git push`.
+
+**Option B — Netlify Drop (easiest, no account needed)**
 1. Go to https://app.netlify.com/drop
 2. Drag this entire folder in. Done — you get a live URL instantly.
 3. To use a custom domain, add it under **Domain settings**.
 
-**Option B — GitHub Pages (free, permanent URL like `kaustubh.github.io`)**
+**Option C — GitHub Pages (free, permanent URL like `kaustubh.github.io`)**
 1. Create a repo (e.g. `kaustubh.github.io`) and push these files.
 2. Repo → **Settings → Pages → Deploy from a branch** → `main` / root.
 3. Your site is live at `https://<username>.github.io`.

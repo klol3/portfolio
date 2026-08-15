@@ -9,8 +9,8 @@ const PORTFOLIO = {
   name: "Kaustubh Lole",
   firstName: "Kaustubh",
   titles: [
+    "Soft Robotics Researcher",
     "Mechanical Engineering Undergraduate",
-    "Autonomous · Soft · Physical Robotics",
   ],
   tagline:
     "I design, fabricate, and test hardware for robots that operate in unconventional environments — underwater, aerial, and structural.",
@@ -65,7 +65,7 @@ const PORTFOLIO = {
   /* Lines typed into the terminal card under the hero */
   terminalLines: [
     "$ whoami",
-    "kaustubh.lole — mechanical engineer & robot builder",
+    "kaustubh.lole — soft robotics researcher & robot builder",
     "$ ls interests/",
     "autonomous_robots/  soft_robotics/  physical_interaction/",
     "$ ./build --future",
@@ -88,7 +88,7 @@ const PORTFOLIO = {
       "Mechanical engineering researcher and builder with 4+ years of hands-on experience designing, fabricating, and testing mechanisms for autonomous robots operating in unconventional environments — underwater, aerial, and structural.",
     paragraphs: [
       "I have a proven track record of shipping novel hardware: the first-ever working marker dropper on a competitive AUV, 77% mass-reducing carbon-fiber suspension linkages, and commercial drone enhancements for disaster relief.",
-      "I'm deeply interested in physical robot interaction and eager to contribute to humanoid or soft robotic development through internships and research opportunities.",
+      "I'm deeply interested in physical robot interaction — from soft inflatable structures to wearable assistive hardware — and I'm always building.",
     ],
   },
 
@@ -113,6 +113,8 @@ const PORTFOLIO = {
         "UAVs / Drones",
         "Soft Robotics",
         "Sensor Integration",
+        "Arduino & Microcontrollers",
+        "PID / Motor Control",
       ],
     },
     {
@@ -209,37 +211,38 @@ const PORTFOLIO = {
       description:
         "Self-directing a wearable robotic arm that mirrors human arm motion to grab and reposition objects — teaching myself robotic kinematics, control theory, and microcontroller programming from first principles.",
       bullets: [
-        "Completed CAD design of the initial arm prototype.",
-        "Designed and CAD-modeled custom 10:1 reduction planetary and cycloidal gearboxes for NEMA 17 stepper motors to achieve high torque and precise motion.",
+        "Modeled and rendered the arm in Fusion 360, including a custom 10:1 planetary gearbox for the high-torque shoulder joint — 3D-printed with correct tolerances on the first try (UCSB IEEE).",
+        "Got hardware moving: a servo mirrors real-time IMU motion, with PID tuning in the Arduino IDE.",
+        "Teaching myself the math behind robot control — coordinate transforms and inverse kinematics — from first principles.",
       ],
-      tags: ["SolidWorks", "Kinematics", "Control Theory", "Microcontrollers"],
+      tags: ["Fusion 360", "PID Control", "IMU", "Arduino", "Kinematics"],
       detail: {
         overview:
-          "A self-directed project to build a wearable robotic arm that mirrors my own arm motion to grab and reposition objects. I'm using it to learn robotic kinematics, control theory, and microcontroller programming from first principles.",
+          "A self-directed project to build a wearable robotic 'third hand' that mirrors my own arm motion to grab and reposition objects — augmenting hands-on work rather than automating it away. I'm using it to learn robotic kinematics, control theory, and microcontroller programming from first principles.",
         meta: [
           { label: "Role", value: "Solo · Self-directed" },
           { label: "Timeline", value: "Ongoing" },
-          { label: "Status", value: "In development" },
+          { label: "Status", value: "Working prototype · In development" },
         ],
         process: [
           {
             step: "Ideation",
-            text: "Started from first principles: mirroring human arm motion is the most intuitive control scheme, so I set clear targets for degrees of freedom and torque before touching CAD.",
+            text: "A wearable 'third hand' for makers and engineers — a partner when standard vises and clamps don't cut it. Mirroring human arm motion is the most intuitive control scheme, so I set clear targets for degrees of freedom and torque before touching CAD.",
             imageKey: "armConcept",
           },
           {
             step: "CAD & Design",
-            text: "Completed the CAD design for the initial arm prototype and modeled custom 10:1 reduction planetary and cycloidal gearboxes for NEMA 17 steppers to get high torque with precise motion.",
+            text: "Modeled and rendered the bulk of the arm in Fusion 360, including a custom 10:1 planetary gearbox for the high-torque shoulder joint.",
             imageKey: "armCad",
           },
           {
             step: "Fabrication",
-            text: "Iterating on manufacturing — 3D-printing structural parts and gearboxes, then integrating motors and drive electronics.",
+            text: "3D-printed structural parts and the gearbox — correct tolerances on the first try, thanks to UCSB IEEE — then integrated motors, servos, and drive electronics.",
             imageKey: "armFabrication",
           },
           {
             step: "Testing & Next Steps",
-            text: "Currently wiring up control: reading joint positions, tuning motion, and closing the loop to mirror arm movement.",
+            text: "A servo responds to IMU motion in real time with PID tuning in the Arduino IDE. Next: full inverse kinematics and coordinated multi-joint motion.",
             imageKey: "armFinal",
           },
         ],

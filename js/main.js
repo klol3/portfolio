@@ -33,8 +33,15 @@
       '<div class="hero-main reveal">' +
       '<span class="eyebrow">' + esc(h.kicker) + "</span>" +
       "<h1 class=\"hero-name\">" + esc(D.name) + "</h1>" +
-      '<p class="hero-title">' + esc(D.titles[0]) + "</p>" +
-      '<p class="hero-title hero-title--sub">' + esc(D.titles[1]) + "</p>" +
+      (D.titles || [])
+        .map(function (t, i) {
+          return (
+            '<p class="hero-title' + (i > 0 ? " hero-title--sub" : "") + '">' +
+            esc(t) +
+            "</p>"
+          );
+        })
+        .join("") +
       '<p class="hero-tagline">' + esc(D.tagline) + "</p>" +
       '<div class="hero-cta">' +
       '<a class="btn btn--primary" href="' + esc(h.ctaPrimary.href) + '">' + esc(h.ctaPrimary.label) + "<span class=\"btn-icon\">" + I.arrow + "</span></a>" +
