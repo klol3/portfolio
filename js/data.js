@@ -32,12 +32,12 @@ const PORTFOLIO = {
     portrait: "",      // assets/images/portrait.jpg   (square or 4:5)
     about: "",         // assets/images/about.jpg      (16:10)
     /* project gallery images — one slot per project page (ideation → product) */
-    wearableArm: "",   // assets/images/wearable-arm.jpg
+    wearableArm: "assets/images/wearable-arm.png", // assets/images/wearable-arm.png
     armConcept: "",    // assets/images/arm-concept.jpg
     armCad: "",        // assets/images/arm-cad.jpg
     armFabrication: "",// assets/images/arm-fabrication.jpg
     armFinal: "",      // assets/images/arm-final.jpg
-    cfLinkages: "",    // assets/images/cf-linkages.jpg
+    cfLinkages: "assets/images/cf-linkages.jpg", // assets/images/cf-linkages.jpg
     cfConcept: "",     // assets/images/cf-concept.jpg
     cfCad: "",         // assets/images/cf-cad.jpg
     cfFabrication: "", // assets/images/cf-fabrication.jpg
