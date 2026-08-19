@@ -33,15 +33,11 @@ const I = {
   award: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5 7 22l5-2.5L17 22l-1.5-7.5"/></svg>',
 };
 
-/* ---------- image slots (placeholders until images are added) ---------- */
-function placeholderEl(imageKey) {
+/* ---------- image slots ---------- */
+function placeholderEl() {
   const el = document.createElement("div");
   el.className = "img-placeholder";
-  el.innerHTML =
-    '<div class="img-placeholder-icon">' + I.image + "</div>" +
-    '<span class="ph-title">Drop your image here</span>' +
-    '<span class="ph-note">save it as</span>' +
-    '<code class="ph-path">assets/images/' + esc(kebab(imageKey)) + ".jpg</code>";
+  el.innerHTML = '<div class="img-placeholder-icon">' + I.image + "</div>";
   return el;
 }
 
@@ -56,12 +52,12 @@ function imgSlot(images, imageKey, alt, modifier) {
     img.loading = "lazy";
     img.addEventListener("error", () => {
       wrap.classList.add("img-slot--empty");
-      wrap.replaceChildren(placeholderEl(imageKey));
+      wrap.replaceChildren(placeholderEl());
     });
     wrap.appendChild(img);
   } else {
     wrap.classList.add("img-slot--empty");
-    wrap.appendChild(placeholderEl(imageKey));
+    wrap.appendChild(placeholderEl());
   }
   return wrap;
 }

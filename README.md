@@ -1,8 +1,8 @@
 # Kaustubh Lole — Engineering Portfolio
 
 A self-contained, zero-dependency portfolio site (HTML + CSS + vanilla JS). It is
-designed to **replace the Wix portfolio** — everything is editable in one file,
-and images are added by dropping files into a folder.
+designed to **replace the Wix portfolio** — all content is editable in one file
+(`js/data.js`) and images live in `assets/images/`.
 
 ## Project structure
 
@@ -14,7 +14,7 @@ js/data.js          → ⭐ ALL your content lives here
 js/common.js        → shared helpers (esc, icons, image slots)
 js/main.js          → renders the home page
 js/project.js       → renders project detail pages
-assets/images/      → drop your photos here
+assets/images/      → project photos
 README.md           → this file
 ```
 
@@ -46,40 +46,6 @@ detail: {
 
 To add a project, copy an existing entry, give it a unique `slug`, and it gets
 its own page automatically — the home card links to it.
-
-## Adding your images
-
-Every image slot shows a dashed **"Drop your image here"** placeholder that tells
-you the exact filename to use. To fill one in:
-
-1. Put your photo into `assets/images/` — for example `assets/images/portrait.jpg`.
-2. Open `js/data.js` and find the matching key inside `images: { ... }`:
-   ```js
-   images: {
-     portrait: "",        // ← change to  "assets/images/portrait.jpg"
-     ...
-   }
-   ```
-3. Refresh the page. If a path is set but the file is missing, the slot
-   automatically falls back to the placeholder — no broken images.
-
-Image keys and suggested files:
-
-| Key            | Suggested file                    | Slot                    |
-| -------------- | --------------------------------- | ----------------------- |
-| `portrait`     | `assets/images/portrait.jpg`      | Hero portrait (4:5)     |
-| `about`        | `assets/images/about.jpg`         | About section (16:10)   |
-| `wearableArm`  | `assets/images/wearable-arm.jpg`  | Wearable Robotic Arm    |
-| `cfLinkages`   | `assets/images/cf-linkages.jpg`   | CF Suspension Linkages  |
-| `asdrpDrones`  | `assets/images/asdrp-drones.jpg`  | Search & Rescue Drones  |
-| `avbotzAuv`    | `assets/images/avbotz-auv.jpg`    | AUV Mission Mechanisms  |
-
-> Tip: drop the file in the folder **first** (or alongside), then set the path.
-> JPG, PNG, and WebP all work.
-
-The `images` object in `js/data.js` also lists every pipeline slot key (e.g.
-`armConcept`, `cfCad`, `droneFabrication`, `auvFinal`) with its suggested
-filename — the placeholder on each page shows the exact path to use.
 
 ## Editing content
 

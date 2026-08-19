@@ -1,7 +1,5 @@
 /* ============================================================
-   PORTFOLIO DATA — edit EVERYTHING from this one file.
-   The entire site renders from the values below.
-   After editing, just refresh the page (or re-open index.html).
+   PORTFOLIO DATA — the entire site renders from this file.
    ============================================================ */
 
 const PORTFOLIO = {
@@ -14,7 +12,7 @@ const PORTFOLIO = {
   ],
   tagline:
     "I design, fabricate, and test hardware for robots that operate in unconventional environments — underwater, aerial, and structural.",
-  location: "Goleta, CA",
+  location: "San Francisco Bay Area / Goleta, CA",
   email: "kaustubhl579@gmail.com",
   emailSecondary: "klole@ucsb.edu",
   phone: "(925) 523-8024",
@@ -24,20 +22,17 @@ const PORTFOLIO = {
      intentionally NOT linked anywhere in the UI. Kept here for reference:
      https://kaustubhl579.wixsite.com/mechanical-enginee-2 */
 
-  /* ---------- Images ----------
-     Drop a file into assets/images/ (e.g. assets/images/portrait.jpg),
-     then set the matching key below to its path.
-     Leave "" to keep the styled "Drop your image here" placeholder. */
+  /* ---------- Images ---------- */
   images: {
-    portrait: "assets/images/portrait.jpg", // assets/images/portrait.jpg
-    about: "assets/images/about.png",    // assets/images/about.png
+    portrait: "assets/images/portrait.jpg",
+    about: "assets/images/about.png",
     /* project gallery images — one slot per project page (ideation → product) */
-    wearableArm: "assets/images/wearable-arm.png", // assets/images/wearable-arm.png
+    wearableArm: "assets/images/wearable-arm.png",
     armConcept: "assets/images/arm-concept.png",
     armCad: "assets/images/arm-cad.png",
     armFabrication: "assets/images/arm-fabrication.png",
     armFinal: "assets/images/arm-final.png",
-    cfLinkages: "assets/images/cf-linkages.jpg", // assets/images/cf-linkages.jpg
+    cfLinkages: "assets/images/cf-linkages.jpg",
     cfConcept: "assets/images/cf-concept.jpg",
     cfCad: "assets/images/cf-cad.png",
     cfFabrication: "assets/images/cf-fabrication.jpg",
@@ -48,10 +43,10 @@ const PORTFOLIO = {
     droneFabrication: "assets/images/drone-fabrication.png",
     droneFinal: "assets/images/drone-final.png",
     avbotzAuv: "assets/images/avbotz-auv.avif",
-    auvConcept: "",    // assets/images/auv-concept.jpg
-    auvCad: "",        // assets/images/auv-cad.jpg
-    auvFabrication: "",// assets/images/auv-fabrication.jpg
-    auvFinal: "",      // assets/images/auv-final.jpg
+    auvConcept: "assets/images/auv-concept.png",
+    auvCad: "assets/images/auv-cad.png",
+    auvFabrication: "assets/images/auv-fabrication.jpg",
+    auvFinal: "assets/images/auv-final.png",
   },
 
   /* ---------- Hero ---------- */
@@ -252,7 +247,7 @@ const PORTFOLIO = {
           },
           {
             step: "Fabrication",
-            text: "3D-printed structural parts and the gearbox — correct tolerances on the first try, thanks to UCSB IEEE — then integrated motors, servos, and drive electronics.",
+            text: "3D-printed the planetary gearbox gearbox — correct tolerances on the first try, thanks to UCSB IEEE.",
             imageKey: "armFabrication",
           },
           {
@@ -291,17 +286,17 @@ const PORTFOLIO = {
           },
           {
             step: "Design",
-            text: "Applied the full mechanical-engineering toolkit: CAD in Onshape, GD&T engineering drawings, and FEA for shear and deformation under 1.5 kN loads.",
+            text: "Applied the full mechanical-engineering toolkit: CAD in SolidWorks, GD&T engineering drawings, and FEA for tensile and sheer failure under 1.5 kN loads.",
             imageKey: "cfCad",
           },
           {
             step: "Fabrication",
-            text: "Manual machining for prototype fixtures, plus active manufacturing of the composite linkage assemblies.",
+            text: "Manual machining on the lathe for prototype fixtures, plus active manufacturing of the composite linkage assemblies.",
             imageKey: "cfFabrication",
           },
           {
             step: "Validation",
-            text: "Load testing against the 3.5× factor-of-safety target, with the control-arm mounting fixture FEA-validated to withstand 6 kN.",
+            text: "Conducted tensile testing on the final assembly with UCSB R&D lead engineer Kirk Fields which empirically withstood 850 lbs of force, verifying a 2.5x factor of safety.",
             imageKey: "cfFinal",
           },
         ],
@@ -330,22 +325,22 @@ const PORTFOLIO = {
         process: [
           {
             step: "Ideation",
-            text: "Built around the first-responder use case: drones that map terrain and optimize search routes in disaster scenarios.",
+            text: "Built around the first-responder use case: Raspberry Pi camera mounting fixture sketch pictured above.",
             imageKey: "droneConcept",
           },
           {
             step: "Design",
-            text: "Integrated sensor arrays for terrain mapping and route optimization; designed thruster guards, sensor mounts, and electrical trays.",
+            text: "Camera mount taken from a rudimentary sketch to a custom mounting fixture for the drone.",
             imageKey: "droneCad",
           },
           {
             step: "Fabrication",
-            text: "FDM-printed custom components and machined parts on the drill press, coordinating closely with electrical and software sub-teams.",
+            text: "3D printer software view of the LIDAR mount prototpye.",
             imageKey: "droneFabrication",
           },
           {
-            step: "Testing & Presenting",
-            text: "Brought the platform to field-ready status and presented results to 100+ attendees at national research expos.",
+            step: "Assembly",
+            text: "Completed electrical tray design and packaging, giving the software team a sensor and controls stack to build on.",
             imageKey: "droneFinal",
           },
         ],
@@ -374,22 +369,22 @@ const PORTFOLIO = {
         process: [
           {
             step: "Ideation",
-            text: "Designed modular mission payloads — marker dropper, torpedo launcher, multiplanar grabber — to handle competition tasks inside constrained electronics bays.",
+            text: "Torpedo launcher mechanism that successfully operated during our 2023 finals run.",
             imageKey: "auvConcept",
           },
           {
             step: "Design",
-            text: "SolidWorks design with waterproofing engineered in from the start: O-ring seals and epoxy resin rated to 250 kPa for high-pressure environments.",
+            text: "Prototype CAD and mounting for the first successful marker dropper in team history.",
             imageKey: "auvCad",
           },
           {
             step: "Fabrication",
-            text: "Rapid prototyping and pool testing of every mechanism — zero pressure failures across 4+ years of field use.",
+            text: "Modular mounting panel custom cut, deburred and installed.",
             imageKey: "auvFabrication",
           },
           {
             step: "Competition",
-            text: "Deployed at international RoboSub competitions; the marker dropper earned the points that secured a 2023 finals spot.",
+            text: "Deployed at international RoboSub competitions; screenshot from the 2023 finals run.",
             imageKey: "auvFinal",
           },
         ],
