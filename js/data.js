@@ -171,6 +171,19 @@ const PORTFOLIO = {
       ],
     },
     {
+      role: "Technical Director",
+      org: "AutoSub",
+      location: "Goleta, CA",
+      period: "Apr 2026 – Present",
+      tag: "AUV · Co-founder",
+      bullets: [
+        "Advising a team of 30+ UCSB engineering students in designing, building, and testing an autonomous submarine.",
+        "Co-leading the business subteam to generate social media content and public presence.",
+        "Heading recruitment and onboarding for all new members across mechanical, electrical, software, and business subteams.",
+        "Co-founded AutoSub Robotics at UCSB and established the technical governance and subteam workflows for our first autonomous underwater vehicle build.",
+      ],
+    },
+    {
       role: "Mechanical / Electrical Engineering Group Lead",
       org: "Autonomous Aerial Vehicles · ASDRP",
       location: "Fremont, CA",
