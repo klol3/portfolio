@@ -29,25 +29,25 @@ const PORTFOLIO = {
      then set the matching key below to its path.
      Leave "" to keep the styled "Drop your image here" placeholder. */
   images: {
-    portrait: "",      // assets/images/portrait.jpg   (square or 4:5)
-    about: "",         // assets/images/about.jpg      (16:10)
+    portrait: "assets/images/portrait.jpg", // assets/images/portrait.jpg
+    about: "assets/images/about.png",    // assets/images/about.png
     /* project gallery images — one slot per project page (ideation → product) */
     wearableArm: "assets/images/wearable-arm.png", // assets/images/wearable-arm.png
-    armConcept: "",    // assets/images/arm-concept.jpg
-    armCad: "",        // assets/images/arm-cad.jpg
-    armFabrication: "",// assets/images/arm-fabrication.jpg
-    armFinal: "",      // assets/images/arm-final.jpg
+    armConcept: "assets/images/arm-concept.png",
+    armCad: "assets/images/arm-cad.png",
+    armFabrication: "assets/images/arm-fabrication.png",
+    armFinal: "assets/images/arm-final.png",
     cfLinkages: "assets/images/cf-linkages.jpg", // assets/images/cf-linkages.jpg
-    cfConcept: "",     // assets/images/cf-concept.jpg
-    cfCad: "",         // assets/images/cf-cad.jpg
-    cfFabrication: "", // assets/images/cf-fabrication.jpg
-    cfFinal: "",       // assets/images/cf-final.jpg
-    asdrpDrones: "",   // assets/images/asdrp-drones.jpg
-    droneConcept: "",  // assets/images/drone-concept.jpg
-    droneCad: "",      // assets/images/drone-cad.jpg
-    droneFabrication: "", // assets/images/drone-fabrication.jpg
-    droneFinal: "",    // assets/images/drone-final.jpg
-    avbotzAuv: "",     // assets/images/avbotz-auv.jpg
+    cfConcept: "assets/images/cf-concept.jpg",
+    cfCad: "assets/images/cf-cad.png",
+    cfFabrication: "assets/images/cf-fabrication.jpg",
+    cfFinal: "assets/images/cf-final.jpg",
+    asdrpDrones: "assets/images/asdrp-drones.png",
+    droneConcept: "assets/images/drone-concept.png",
+    droneCad: "assets/images/drone-cad.png",
+    droneFabrication: "assets/images/drone-fabrication.png",
+    droneFinal: "assets/images/drone-final.png",
+    avbotzAuv: "assets/images/avbotz-auv.avif",
     auvConcept: "",    // assets/images/auv-concept.jpg
     auvCad: "",        // assets/images/auv-cad.jpg
     auvFabrication: "",// assets/images/auv-fabrication.jpg
