@@ -242,17 +242,17 @@ const PORTFOLIO = {
           },
           {
             step: "CAD & Design",
-            text: "Modeled and rendered the bulk of the arm in Fusion 360, including a custom 10:1 planetary gearbox for the high-torque shoulder joint.",
+            text: "Modeled and rendered the bulk of the arm in Fusion 360, including custom 10:1 planetary and cycloidal gearboxes for the high-torque shoulder joint.",
             imageKey: "armCad",
           },
           {
             step: "Fabrication",
-            text: "3D-printed the planetary gearbox gearbox — correct tolerances on the first try, thanks to UCSB IEEE.",
+            text: "3D-printed the planetary gearbox, with proper 3D printer tolerance stackup, ensuring all parts align and rotate smoothly.",
             imageKey: "armFabrication",
           },
           {
             step: "Testing & Next Steps",
-            text: "A servo responds to IMU motion in real time with PID tuning in the Arduino IDE. Next: full inverse kinematics and coordinated multi-joint motion.",
+            text: "Achieved mirroring between IMU data and servo positioning, laying the foundation for future arm to robot mapping.",
             imageKey: "armFinal",
           },
         ],

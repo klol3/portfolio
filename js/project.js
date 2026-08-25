@@ -80,12 +80,11 @@
       /* process pipeline */
       (steps.length
         ? '<section class="p-section reveal"><h2>From Ideation to Product</h2>' +
-          '<p class="p-section-sub">How this project came together — each step is ready for a photo.</p>' +
           '<div class="pipeline">' +
           steps
             .map(
               (s, i) =>
-                '<figure class="pipeline-step reveal">' +
+                '<figure class="pipeline-step reveal pipeline-step--' + (i % 2 === 0 ? "image-left" : "image-right") + '">' +
                 '<div class="pipeline-img">' + imgSlot(D.images, s.imageKey, project.title + " — " + s.step).outerHTML + "</div>" +
                 "<figcaption>" +
                 '<span class="pipeline-num">' + String(i + 1).padStart(2, "0") + "</span>" +
