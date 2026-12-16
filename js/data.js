@@ -496,10 +496,10 @@ const PORTFOLIO = {
       description:
         "Lead engineer on a $1,225 grant to replace steel FSAE push rods and tie rods with carbon-fiber tubes. I ran the project from the first concept to manufacturing.",
       bullets: [
-        "Used CAD (Onshape), GD&T drawings, FEA for shear and deflection under 1.5 kN, and lathe work for the prototypes.",
+        "Used CAD (SolidWorks), GD&T drawings, FEA for shear and deflection under 1.5 kN, and lathe work for the prototypes.",
         "Studied bonded joints and failure modes. The design projects a 77% mass cut at a 3.5 safety factor under max load.",
       ],
-      tags: ["Onshape", "FEA", "GD&T", "Carbon Fiber", "Machining"],
+      tags: ["SolidWorks", "FEA", "GD&T", "Carbon Fiber", "Machining"],
       detail: {
         meta: [
           { label: "Role", value: "Lead Engineer · URCA grant" },
