@@ -8,3 +8,4 @@ desktop-v2.db-wal
 .DS_Store
 Thumbs.db
 *.log
+/freebuff-sites-build/

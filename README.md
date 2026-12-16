@@ -9,7 +9,7 @@ designed to **replace the Wix portfolio** — all content is editable in one fil
 ```
 index.html          → home page skeleton (nav, hero, sections)
 project.html        → project case-study page (renders from ?slug=)
-css/styles.css      → all styling (dark engineering theme)
+css/styles.css      → all styling (charcoal, olive, volt accent)
 js/data.js          → ⭐ ALL your content lives here
 js/common.js        → shared helpers (esc, icons, image slots)
 js/main.js          → renders the home page
@@ -25,32 +25,55 @@ Just open `index.html` in a browser. No server, no build, no dependencies.
 ## Project pages (case studies)
 
 Each project card on the home page links to its own **case-study page**
-(`project.html?slug=...`) — like the Wix portfolio, but self-hosted. Each page
-has a hero photo slot plus a **"From Ideation to Product"** pipeline with four
-labeled image slots (concept → design → fabrication → final), an overview,
-highlights, and prev/next navigation between projects.
+(`project.html?slug=...`) — like the Wix portfolio, but self-hosted. Every page
+uses the same five numbered sections: Problem & Requirements, Design &
+Iteration, Analysis & Prototyping, Testing & Results, and What I'd Improve
+Next. Each page has a hero image and prev/next navigation.
 
 All of it is edited in `js/data.js`, inside each project's `detail` object:
 
 ```js
 detail: {
-  overview: "...",
   meta: [ { label: "Role", value: "..." }, ... ],
-  process: [
-    { step: "Ideation", text: "...", imageKey: "armConcept" },
-    { step: "CAD & Design", text: "...", imageKey: "armCad" },
-    ...
-  ],
+  problem: {
+    text: "2–3 sentences",
+    constraints: [ { label: "...", text: "..." } ],
+  },
+  design: {
+    text: "...",
+    builds: [ { ratio: "10:1", title: "...", use: "...", text: "..." } ],
+    figures: [ { imageKey: "gearboxConcept", caption: "..." } ],
+    decisions: [ { title: "...", text: "...", rejected: "...", tradeoff: "..." } ],
+  },
+  analysis: {
+    text: "...",
+    tables: [ { title: "...", columns: ["Check", "Load case", "Result"], align: ["left", "right", "left"], rows: [["...", "...", "..."]], caption: "..." } ],
+    figures: [ { imageKey: "gearboxFabrication", caption: "..." } ],
+  },
+  testing: {
+    text: "...",
+    tables: [ { title: "...", columns: ["Component", "Old", "New", "Change"], align: ["left", "right", "right", "right"], strongRows: [0], rows: [["...", "...", "...", { text: "-10%", tone: "down" }]], caption: "..." } ],
+    figures: [ { imageKey: "gearboxBench", caption: "..." } ],
+    results: [ { value: "10:1", label: "..." } ],
+  },
+  improve: "One concrete change for v2 (2 sentences).",
 }
 ```
 
 To add a project, copy an existing entry, give it a unique `slug`, and it gets
 its own page automatically — the home card links to it.
 
+`tables` is optional in the `analysis` and `testing` sections. Use it to show a
+calculation or mass table as live text instead of a photo of paper. `align`
+sets each column to `"left"` or `"right"` (default: first left, rest right).
+`strongRows` lists row indexes to bold as totals; the first one gets a heavier
+top rule. A cell can be a string, or `{ text, tone }` with `tone` set to
+`"down"` (accent color) or `"up"` (muted).
+
 ## Editing content
 
 Everything (name, tagline, skills, experience, projects, education, awards,
-contact links, terminal text) is in **`js/data.js`**. Edit it, save, refresh.
+contact links) is in **`js/data.js`**. Edit it, save, refresh.
 
 - Add a project: copy an existing entry in the `projects` array, update fields,
   and add an `imageKey`.

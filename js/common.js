@@ -47,19 +47,51 @@ function imgSlot(images, imageKey, alt, modifier) {
   const src = images && images[imageKey];
   if (src) {
     const img = document.createElement("img");
-    img.src = src;
     img.alt = alt || "";
     img.loading = "lazy";
+    /* attach the handler before src: a fast 404 can fire before a later
+       listener is registered */
     img.addEventListener("error", () => {
       wrap.classList.add("img-slot--empty");
       wrap.replaceChildren(placeholderEl());
     });
+    img.src = src;
     wrap.appendChild(img);
   } else {
     wrap.classList.add("img-slot--empty");
     wrap.appendChild(placeholderEl());
   }
   return wrap;
+}
+
+/* captured errors: imgSlot output is inserted with outerHTML, which drops
+   per-element listeners, so handle missing images at the document level */
+document.addEventListener(
+  "error",
+  (e) => {
+    const img = e.target;
+    if (!img || img.tagName !== "IMG") return;
+    const wrap = img.closest(".img-slot");
+    if (!wrap) return;
+    wrap.classList.add("img-slot--empty");
+    wrap.replaceChildren(placeholderEl());
+  },
+  true
+);
+
+/* after HTML insertion, wire the live <img> nodes: a missing file swaps
+   the frame for a placeholder instead of a broken icon */
+function prepareImages() {
+  $$(".img-slot img").forEach((img) => {
+    const fail = () => {
+      const wrap = img.closest(".img-slot");
+      if (!wrap) return;
+      wrap.classList.add("img-slot--empty");
+      wrap.replaceChildren(placeholderEl());
+    };
+    if (img.complete && img.naturalWidth === 0) fail();
+    else img.addEventListener("error", fail);
+  });
 }
 
 /* ---------- scroll reveal ---------- */

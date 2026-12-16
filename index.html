@@ -5,22 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kaustubh Lole — Mechanical Engineering Portfolio</title>
   <meta name="description" content="Kaustubh Lole — Mechanical engineering undergraduate at UCSB specializing in autonomous, soft, and physical robotics. Designer and builder of hardware for robots that operate underwater, aerial, and structural." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b111c'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='32' font-weight='bold' fill='%232dd4bf' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161817'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' fill='%23d4ff00' text-anchor='middle'%3EKL%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- grid overlay + glow backdrop -->
-  <div class="bg-grid" aria-hidden="true"></div>
-
   <!-- ================= NAV ================= -->
   <header class="nav">
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo" id="navLogo">~/kaustubh</a>
+      <a href="#hero" class="nav-logo" id="navLogo">Kaustubh Lole</a>
       <nav class="nav-links" id="navLinks" aria-label="Primary"></nav>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -36,8 +33,10 @@
     <section id="about" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// about</span>
-          <h2 class="section-title">About Me</h2>
+          <p class="section-label"><span>01</span>About</p>
+          <div>
+            <h2 class="section-title">Hands-on, from first sketch to final test.</h2>
+          </div>
         </div>
         <div id="aboutBody"></div>
       </div>
@@ -47,8 +46,11 @@
     <section id="projects" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// projects</span>
-          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-label"><span>02</span>Projects</p>
+          <div>
+            <h2 class="section-title">Selected projects</h2>
+            <p class="section-sub">Four projects, each with the problem, the design iteration, and the measured results.</p>
+          </div>
         </div>
         <div id="projectsBody"></div>
       </div>
@@ -58,9 +60,11 @@
     <section id="skills" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// skills</span>
-          <h2 class="section-title">Skills &amp; Tools</h2>
-          <p class="section-sub">The toolkit I reach for when designing, analyzing, and fabricating robot hardware.</p>
+          <p class="section-label"><span>03</span>Skills</p>
+          <div>
+            <h2 class="section-title">Skills and tools</h2>
+            <p class="section-sub">Software, machines, and methods I use to take a part from model to hardware.</p>
+          </div>
         </div>
         <div id="skillsBody"></div>
       </div>
@@ -70,9 +74,11 @@
     <section id="experience" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// experience</span>
-          <h2 class="section-title">Experience</h2>
-          <p class="section-sub">Research, competition, and industry-adjacent roles building autonomous systems.</p>
+          <p class="section-label"><span>04</span>Experience</p>
+          <div>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-sub">Lab and competition work, most recent first.</p>
+          </div>
         </div>
         <div id="experienceBody"></div>
       </div>
@@ -82,8 +88,10 @@
     <section id="education" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// education</span>
-          <h2 class="section-title">Education &amp; Awards</h2>
+          <p class="section-label"><span>05</span>Education</p>
+          <div>
+            <h2 class="section-title">Education and awards</h2>
+          </div>
         </div>
         <div id="educationBody"></div>
       </div>
@@ -93,9 +101,11 @@
     <section id="contact" class="section section-pad">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">// contact</span>
-          <h2 class="section-title">Let's Build Something</h2>
-          <p class="section-sub" id="contactSub"></p>
+          <p class="section-label"><span>06</span>Contact</p>
+          <div>
+            <h2 class="section-title">Let's build something.</h2>
+            <p class="section-sub" id="contactSub"></p>
+          </div>
         </div>
         <div id="contactBody"></div>
       </div>
@@ -105,7 +115,8 @@
   <!-- ================= FOOTER ================= -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p><span class="footer-prompt">$</span> © <span id="year">2026</span> Kaustubh Lole · built with HTML, CSS &amp; JS</p>
+      <p>© <span id="year">2026</span> Kaustubh Lole</p>
+      <p>HTML, CSS, and JavaScript</p>
     </div>
   </footer>
 
